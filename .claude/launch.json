@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "playable",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["dist/serve.py"],
+      "port": 8123
+    }
+  ]
+}
